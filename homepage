@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hair Products TX | Home</title>
+  <meta name="description" content="Hair Products TX — quality hair essentials at great prices." />
+  <style>
+    :root{
+      --bg:#0b1220;
+      --card:#101a2e;
+      --text:#eef3ff;
+      --muted:#a9b6d8;
+      --brand:#7c5cff;
+      --brand2:#24c8ff;
+      --border:rgba(255,255,255,.12);
+      --shadow: 0 12px 36px rgba(0,0,0,.38);
+      --radius: 18px;
+      --max: 1100px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+      color:var(--text);
+      background:
+        radial-gradient(1200px 560px at 15% -10%, rgba(124,92,255,.35), transparent 60%),
+        radial-gradient(900px 520px at 90% 0%, rgba(36,200,255,.25), transparent 55%),
+        var(--bg);
+      line-height:1.55;
+    }
+    a{color:inherit}
+    .wrap{max-width:var(--max); margin:0 auto; padding:26px 18px 60px}
+    header{
+      display:flex; align-items:center; justify-content:space-between; gap:12px;
+      padding:10px 0 20px;
+    }
+    .logo{display:flex; align-items:center; gap:10px; font-weight:800; letter-spacing:.2px}
+    .mark{
+      width:40px; height:40px; border-radius:14px;
+      background: linear-gradient(135deg, var(--brand), var(--brand2));
+      box-shadow: var(--shadow);
+    }
+    nav{display:flex; gap:10px; flex-wrap:wrap}
+    nav a{
+      text-decoration:none; color:var(--muted);
+      padding:8px 10px; border-radius:12px;
+    }
+    nav a:hover{background:rgba(255,255,255,.06); color:var(--text)}
+    .card{
+      background: rgba(16,26,46,.72);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(10px);
+    }
+    .hero{
+      display:grid; grid-template-columns: 1.1fr .9fr; gap:16px;
+      align-items:stretch;
+      margin-top:10px;
+    }
+    .hero-left{padding:30px}
+    h1{
+      margin:0 0 10px;
+      font-size: clamp(30px, 4.4vw, 52px);
+      line-height:1.05;
+      letter-spacing:-.4px;
+    }
+    .subtitle{margin:0 0 18px; color:var(--muted); max-width:58ch}
+    .cta{display:flex; gap:10px; flex-wrap:wrap; margin-top:18px}
+    .btn{
+      border:1px solid var(--border);
+      background:rgba(255,255,255,.06);
+      color:var(--text);
+      padding:11px 14px;
+      border-radius:14px;
+      text-decoration:none;
+      display:inline-flex; align-items:center; gap:10px;
+      font-weight:700;
+    }
+    .btn.primary{
+      border:none;
+      background: linear-gradient(135deg, var(--brand), var(--brand2));
+      color:#07101f;
+      box-shadow: 0 14px 34px rgba(124,92,255,.25);
+    }
+    .btn:hover{transform: translateY(-1px)}
+    .btn:active{transform: translateY(0)}
+    .hero-right{padding:22px; display:flex; flex-direction:column; gap:14px}
+
+    /* Illustrative panel */
+    .illustration{
+      position:relative;
+      overflow:hidden;
+      padding:18px;
+      min-height: 320px;
+    }
+    .blob{
+      position:absolute; inset:auto;
+      width:280px; height:280px; border-radius: 60% 40% 50% 50%;
+      filter: blur(0px);
+      opacity:.9;
+    }
+    .blob.one{
+      top:-70px; left:-80px;
+      background: radial-gradient(circle at 30% 30%, rgba(124,92,255,.95), rgba(124,92,255,.1) 70%);
+    }
+    .blob.two{
+      bottom:-90px; right:-90px;
+      background: radial-gradient(circle at 30% 30%, rgba(36,200,255,.9), rgba(36,200,255,.1) 70%);
+    }
+    .spark{
+      position:absolute; width:10px; height:10px; border-radius:999px;
+      background: rgba(255,255,255,.9);
+      box-shadow: 0 0 18px rgba(255,255,255,.35);
+      opacity:.7;
+    }
+    .spark.s1{top:48px; right:54px}
+    .spark.s2{top:92px; right:110px; width:7px; height:7px; opacity:.6}
+    .spark.s3{bottom:60px; left:60px; width:8px; height:8px; opacity:.55}
+
+    .illobox{
+      position:relative;
+      border:1px solid var(--border);
+      background:rgba(255,255,255,.04);
+      border-radius: 16px;
+      padding:16px;
+      margin-top: 120px;
+    }
+    .tag{
+      display:inline-flex; align-items:center; gap:10px;
+      padding:10px 12px;
+      border-radius:999px;
+      border:1px solid var(--border);
+      background:rgba(255,255,255,.04);
+      color:var(--muted);
+      font-size: 14px;
+    }
+    .dot{width:10px; height:10px; border-radius:999px; background:var(--brand2)}
+    .grid{
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap:14px;
+      margin-top:16px;
+    }
+    .feature{padding:18px}
+    .feature h3{margin:0 0 8px; font-size:16px}
+    .feature p{margin:0; color:var(--muted); font-size:14px}
+
+    .strip{
+      margin-top:16px;
+      padding:18px;
+      display:flex; align-items:center; justify-content:space-between; gap:12px;
+    }
+    .strip p{margin:0; color:var(--muted)}
+    footer{margin-top:26px; color:var(--muted); font-size:13px; text-align:center}
+
+    @media (max-width: 900px){
+      .hero{grid-template-columns:1fr}
+      .grid{grid-template-columns:1fr}
+      nav{justify-content:flex-start}
+      .illobox{margin-top: 110px;}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">
+        <div class="mark" aria-hidden="true"></div>
+        <div>Hair Products TX</div>
+      </div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main class="hero">
+      <section class="card hero-left">
+        <h1>Welcome to Hair Products TX.</h1>
+        <p class="subtitle">
+          Your go-to spot for reliable hair essentials — simple, stylish, and priced right.
+          Browse our durags and more, and keep your look sharp every day.
+        </p>
+
+        <div class="cta">
+          <a class="btn primary" href="products.html">Shop Durags →</a>
+          <a class="btn" href="#why">Why choose us</a>
+        </div>
+
+        <div class="grid" id="why" style="margin-top:18px;">
+          <div class="card feature">
+            <h3>Quality you can feel</h3>
+            <p>Comfortable materials designed for everyday wear.</p>
+          </div>
+          <div class="card feature">
+            <h3>Fast & simple</h3>
+            <p>Easy browsing, clear prices, no fuss.</p>
+          </div>
+          <div class="card feature">
+            <h3>Style options</h3>
+            <p>Classic colors that work with any outfit.</p>
+          </div>
+        </div>
+
+        <div class="card strip">
+          <p><strong>Featured:</strong> Silky Satin Durags — <strong>£4.99</strong></p>
+          <a class="btn" href="products.html">View product</a>
+        </div>
+      </section>
+
+      <aside class="card hero-right">
+        <div class="tag"><span class="dot"></span> New arrivals & essentials</div>
+        <div class="tag"><span class="dot" style="background:var(--brand)"></span> Affordable pricing</div>
+
+        <div class="card illustration" aria-label="Illustration panel">
+          <div class="blob one" aria-hidden="true"></div>
+          <div class="blob two" aria-hidden="true"></div>
+          <div class="spark s1" aria-hidden="true"></div>
+          <div class="spark s2" aria-hidden="true"></div>
+          <div class="spark s3" aria-hidden="true"></div>
+
+          <div class="illobox">
+            <div style="font-weight:800; font-size:16px; margin-bottom:6px;">Today’s vibe</div>
+            <div style="color:var(--muted); font-size:14px;">
+              Smooth satin. Clean fit. Extra-long tails. Ready for waves & protection.
+            </div>
+          </div>
+        </div>
+
+        <div class="card" style="padding:16px; border-radius:16px; background:rgba(255,255,255,.03); border:1px solid var(--border);">
+          <div style="font-weight:800; margin-bottom:6px;">Hours & delivery</div>
+          <div style="color:var(--muted); font-size:14px;">
+            Add your store hours here — and delivery/pickup details when you’re ready.
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <section class="card" id="contact" style="margin-top:16px; padding:22px;">
+      <h2 style="margin:0 0 8px;">Contact</h2>
+      <p style="margin:0 0 14px; color:var(--muted);">
+        Want to ask about products or stock? Send a message below. (This demo form doesn’t send yet.)
+      </p>
+
+      <form onsubmit="event.preventDefault(); alert('Thanks! This demo form does not send yet.');" style="display:grid; gap:10px; max-width:560px;">
+        <input required placeholder="Your name" style="padding:12px; border-radius:14px; border:1px solid var(--border); background:rgba(0,0,0,.15); color:var(--text); outline:none;">
+        <input required type="email" placeholder="Your email" style="padding:12px; border-radius:14px; border:1px solid var(--border); background:rgba(0,0,0,.15); color:var(--text); outline:none;">
+        <textarea required placeholder="Your message" style="min-height:120px; padding:12px; border-radius:14px; border:1px solid var(--border); background:rgba(0,0,0,.15); color:var(--text); outline:none; resize:vertical;"></textarea>
+        <button class="btn primary" type="submit" style="justify-content:center; cursor:pointer;">Send</button>
+      </form>
+    </section>
+
+    <footer>
+      © <span id="y"></span> Hair Products TX
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
